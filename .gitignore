@@ -1,0 +1,7 @@
+# Compilados Java
+*.class
+# Carpetas con binarios
+/out/
+/bin/
+# VS Code
+.vscode/
